@@ -1,0 +1,6 @@
+{
+  "functions": { "api/*.js": { "maxDuration": 60 } },
+  "rewrites": [
+    { "source": "/.netlify/functions/chat", "destination": "/api/chat" }
+  ]
+}
